@@ -1,0 +1,117 @@
+.container{
+    width: 268px;
+    height: 114px;
+    background-color: #ffff;
+    border-radius: 10px;
+}
+
+.priceCard .title{
+    font-size: 16px;
+    color: #000000;
+}
+
+.priceCard{
+    padding: 16px;
+}
+
+.priceText{
+   max-width: 236px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.gel1{
+    font-size: 16px;
+    color: #000000;
+}
+
+.gel2{
+    font-size: 16px;
+    color: #000000;
+}
+
+.slideContainer{
+    position: relative;
+    top: 15px;
+}
+
+.containerRating{
+    width: 268px;
+    height: 114px;
+    background-color: #ffff;
+    border-radius: 10px;
+}
+
+.ratingGroup{
+    display: flex;
+    flex-direction: column;
+    gap:5px ;
+    position: relative;
+    top: 10px   ;
+}
+
+.box {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    background-color: white;
+  }
+  
+  .box:hover {
+    border-color: #1890ff;
+  }
+  
+  .checked {
+    background-color: #1890ff; // მწვანე ფონზე
+    border-color: #1890ff;
+  }
+  
+  .checkmark {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+
+  .rate1{
+    display: flex;
+    align-items: center;
+    gap:5px ;
+  }
+
+    
+
+  .rate2{
+    display: flex;
+    align-items: center;
+    gap:5px ;
+  }
+
+  .rightCard{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .ratingTitle{
+    color: #000000;
+    font-size: 16px;
+  }
+
+  .rating{
+    padding: 16px;
+  }
+
+
+  @media (max-width:600px) {
+    .rightCard{
+      display: none;
+    }
+  }

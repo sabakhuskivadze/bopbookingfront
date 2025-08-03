@@ -1,0 +1,65 @@
+.cardTextGroup{
+    background-color: #fff;
+    position: relative;
+    border-radius: 0 0 12px 12px;
+    height: 236px;
+    bottom: 8px;
+    width: 456px;
+}
+
+.text{
+    display: flex
+    ;
+        align-items: center;
+        justify-content: space-between;
+        padding: 5px;
+}
+
+.list1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.list2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.line{
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #2354a5;
+}
+
+.list{
+    display: flex
+    ;
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+        position: relative;
+        top: 30px;
+}
+
+.title{
+    font-family: Montserrat, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #181818;
+}
+
+.step{
+    font-family: Montserrat, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2354a5;
+}
+
+.desc{
+    color: rgb(52, 52, 52);
+    font-family: Gilroy-Medium;
+    font-size: 16px;
+}

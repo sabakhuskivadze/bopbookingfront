@@ -1,0 +1,94 @@
+.textTitle {
+    font-family: "Gilroy-Bold", "DejaVu Sans Bold", sans-serif;
+    font-feature-settings: "case" on;
+    font-weight: 700;
+    font-size: 55px;
+    background: linear-gradient(91.32deg, #060923 20%, #2d71f6 110.12%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+
+.aboutTitle {
+    font: 20px Gilroy-Regular, Cambay-Regular;
+    color: #888fa0;
+    line-height: 30px;
+    font-size: 16px;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.activeUserTitle {
+    color: #1a1a1a;
+    font-family: Gilroy-Bold, DejaVu Sans Bold, sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 23px;
+    letter-spacing: 0.5px;
+}
+
+.descriptionActive {
+    color: #898da8;
+}
+
+.rateTitle {
+    color: #1a1a1a;
+    font-family: Gilroy-Bold, DejaVu Sans Bold, sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 23px;
+    letter-spacing: 0.5px;
+}
+
+.rate {
+    display: flex;
+    align-items: center;
+}
+
+.btn2 {
+    width: 100%;
+    max-width: 300px;
+    background-color: rgb(60, 116, 255);
+    color: #fff;
+    font-family: 'Gilroy-Bold', 'DejaVu Sans Bold', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    padding: 0px 32px;
+    border-radius: 12px;
+    height: 58px;
+    cursor: pointer;
+}
+
+.textContainer{
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.aboutWeb{
+    padding-top: 70px;
+    display: flex
+    ;
+        align-items: center;
+        justify-content: center;
+}
+
+.containerGroup{
+    display: flex
+    ;
+        align-items: center;
+        gap: 30px;
+}
+
+.about{
+    background: #fff;
+    height: 820px;
+}

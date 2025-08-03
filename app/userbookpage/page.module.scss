@@ -1,0 +1,55 @@
+@use "sass:color";
+
+$brand: #235aff;
+
+.container {
+  max-width: 600px;
+  margin: 3rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+
+  h2 {
+    color: $brand;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+  }
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: #fafafa;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.avatar {
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.shop {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.button {
+  display: inline-block;
+  background: $brand;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s;
+
+  &:hover {
+    background: color.scale($brand, $lightness: -10%);
+  }
+}

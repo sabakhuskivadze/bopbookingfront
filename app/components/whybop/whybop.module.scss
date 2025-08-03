@@ -1,0 +1,87 @@
+.whyBopTitle{
+    font-family: Montserrat, sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    color: #181818;
+}
+
+.description{
+    font-family: Circular Std, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #181818cc;
+    line-height: 28px;
+    height: 224px;
+    max-width: 496px;
+}
+
+
+.btn4{
+    border: 1px solid #2354a5;
+    border-radius: 35px;
+    background: transparent;
+    padding: 0 32px;
+    color: #2354a5;
+    width: 223px;
+    height: 43px;
+}
+
+.whybop{
+    padding-top: 200px;
+}
+
+.card{
+    background-color: #fff;
+    box-shadow: 0 8px 24px #0000000a;
+    border-radius: 32px;
+    padding: 32px;
+    max-width: 328px;
+    height: 416px;
+}
+
+.container{
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.textContainer{
+    display: flex
+    ;
+        flex-direction: column;
+        gap: 55px;
+}
+
+.selectBarberTitle{
+    font-size: 16px;
+    font-family: Circular Std, sans-serif;
+    color: #181818;
+    font-weight: 700;
+    line-height: 24px;
+}
+
+.selectBarberDesc{
+    color: #1818188f;
+    line-height: 24px;
+}
+
+.bookBarberTitle{
+    font-size: 16px;
+    font-family: Circular Std, sans-serif;
+    color: #181818;
+    font-weight: 700;
+    line-height: 24px;
+}
+
+.bookBarberDesc{
+    color: #1818188f;
+    line-height: 24px;
+}
+
+.cardContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}

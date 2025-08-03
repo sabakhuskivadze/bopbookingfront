@@ -1,0 +1,273 @@
+.btn2 {
+    background: #218cac;
+    border: 1px solid #218cac;
+    color: #fff;
+    padding: 14px;
+    width: 303px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.btn2:hover {
+    opacity: .8;
+    transition: opacity 50ms ease-in;
+}
+
+.bookingHeader {
+    max-width: 100%;
+    background-color: #fff;
+    height: 96px;
+    box-shadow: 0 6px 10px 0 rgba(0, 0, 0, .11);
+    margin: auto;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 100;
+    
+}
+
+.Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 31px;
+    max-width: 1108px;
+    margin: auto;
+}
+
+.HeaderGroup {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.bookingHeaderTitle {
+    color: #484848;
+    font-size: 24px;
+    font-family: ProximaNova-Semibold;
+}
+
+.location {
+    color: rgb(118, 118, 118);
+    font-size: 12px;
+}
+
+
+.info {
+    background-color: #ebebeb;
+    border-radius: 6px;
+    padding: 30px 22px 1px;
+    max-width: 286px;
+    height: 520px;
+}
+
+.card {
+    display: flex;
+    gap: 90px;
+    justify-content: center;
+}
+
+
+.Infotext {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.line{
+    display: none;
+    border: 1px solid rgb(72, 72, 72);
+}
+
+.contactInfo{
+    display: flex
+    ;
+        flex-direction: column;
+        gap: 15px;
+}
+
+.phoneNumber{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.btnCall{
+    background: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    color: #000;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.number{
+    display: flex
+    ;
+        align-items: center;
+}
+
+.phoneNumberImg{
+    width: 24px;
+}
+
+.about{
+    color: #383734;
+}
+
+.description{
+    color: #484848;
+}
+
+.contactTitle{
+    color: #383734;
+}
+
+.headerImg{
+    width: 48px;
+    border-radius: 50%;
+}
+
+.days{
+    display: flex;
+    max-width: 260px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.workDays{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.daysTitle{
+    color: #484849;
+    font-size: 14px;
+}
+
+
+.services{
+    max-width: 682px;
+    justify-content: center;
+    margin: auto;
+    position: relative;
+    right: 196px;
+}
+
+.serviceSearch{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.containerService{
+    display: flex
+    ;
+        flex-direction: column;
+        gap: 25px;
+}
+
+.serviceInput{
+    background-color: #ebebeb;
+    border-radius: 8px;
+    padding: 10px 30px;
+    width: 300px;
+    border: none;
+    outline: none;
+}
+
+.serviceContainerGroup{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.textServiceGroup{
+    display: flex;
+    justify-content: space-between;
+}
+
+.listService{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    background-color: #e0e0e0;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.priceGroup{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.serviceName{
+    color: rgb(72, 72, 72);
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.serviceTitle{
+    color: rgb(72, 72, 72);
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.serviceStyle{
+    color: rgb(56, 55, 52);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.serviceStyleDescription{
+    color: rgba(23, 23, 23, 0.7);
+    font-size: 14px;
+
+}
+
+.btnPrice1{
+    background-color: rgb(33, 140, 172);
+    border: 1px solid #218cac;
+    color: #fff;
+}
+
+.adminPanel{
+    display: flex;
+    align-items: center;
+}
+
+.titleTextContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.containerListService{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.AddBtn{
+    background-color: #132131;
+    width: 184px;
+    height: 40px;
+    border-radius: 8px;
+    padding: 12px;
+    border: none;
+    outline: none;
+    color: #3396FF;
+    cursor: pointer;
+    text-align: center;
+}
+
+.salonImg1{
+    color: transparent;
+    position: relative;
+    left: 38px;
+    z-index: 1;
+    bottom: 1px;
+}

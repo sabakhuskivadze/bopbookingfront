@@ -1,0 +1,56 @@
+.salonCard{
+    background-color: #ffff;
+    width: 308px;
+    height: 302px;
+    border-radius: 10px;
+}
+
+.salonImg{
+    text-align: center
+    ;
+    border-radius: 7px;
+    width: 284px;
+    height: 180px;
+}
+
+.container{
+    display: flex
+    ;
+        max-width: 972px;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+}    
+
+.salonCard{
+    padding: 5px;
+    display: flex
+    ;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.location{
+    display: flex;
+}
+
+.rating{
+    display: flex;
+}
+
+.text{
+    display: flex
+    ;
+        flex-direction: column;
+        gap: 10px;
+}
+
+.titleBarbershops{
+    color: #000000;
+}
+
+.barbershopDesc{
+    color:#939393 ;
+}

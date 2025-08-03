@@ -1,0 +1,132 @@
+.haircutBtn{
+    background-color: #235AFF;
+    color: #ffff;
+    text-align: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    width: 101px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:8px ;
+}
+
+.nail {
+    color: #a0a0a0;
+    background-color: #f5f5f5;
+    text-align: center;
+    outline: none;
+    cursor: pointer;
+    width: 101px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: border 0.4s ease-in; 
+    border: 1px solid transparent; 
+  }
+  
+
+
+.beard{
+    color: #A0A0A0;
+    background-color: #F5F5F5;
+    text-align: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    width: 101px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:8px ;
+    transition: border 0.4s ease-in; 
+    border: 1px solid transparent; 
+}
+
+
+.massage{
+    color: #A0A0A0;
+    background-color: #F5F5F5;
+    text-align: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    width: 101px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:8px ;
+    transition: border 0.4s ease-in; 
+    border: 1px solid transparent; 
+}
+
+.nail:hover {
+    border: 1px solid #a0a0a0; 
+  }
+
+
+.beard:hover{
+    border: 1px solid #a0a0a0; 
+}
+
+
+.massage:hover{
+    border: 1px solid #a0a0a0; 
+}
+
+
+.haircut{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.container{
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 26px;
+}
+
+.locate{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.Title{
+    color: #939393;
+    font-size: 14px;
+}
+
+.location{
+    color:#0B0C15 ;
+    font-size: 16px;
+}
+
+@media (max-width:600px) {
+    .haircutBtn{
+        display: none;
+    }
+    .nail{
+        display: none;
+    }
+    .beard{
+        display: none;
+    }
+    .massage{
+        display: none;
+    }
+}

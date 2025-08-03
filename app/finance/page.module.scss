@@ -1,0 +1,59 @@
+.total{
+    background-color: #2F4644;
+    max-width: 331px;
+    height: 209px;
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: auto;
+}
+
+.financePayment{
+    padding-top: 200px;
+}
+
+.bankCard{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cardNumber{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cardInfo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.balanceCard{
+    color: #ffff;
+    font-weight: 200;
+}
+
+.cardNumber1{
+    color: #fff;
+}
+
+.card1{
+    color: #878B8B;
+}
+
+.card2{
+    color: #fff;
+    font-size: 24px;
+}
+
+.earned{
+    background-color: #DCFAED;
+    width: 330px;
+    height: 124px;
+    border-radius: 5px;
+}
+

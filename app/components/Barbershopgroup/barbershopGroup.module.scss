@@ -1,0 +1,112 @@
+.booking{
+    display: flex;
+    width: 781px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list{
+    display: flex;
+}
+
+.book{
+    display: flex;
+    gap: 20px;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+}
+
+.listContainer{
+    display: flex;
+}
+
+.title{
+    color: #484848;
+}
+
+.location{
+    color: rgb(72, 72, 72);
+    font-size: 14px;
+}
+
+.nameCard{
+    color: rgb(56, 55, 52);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.description{
+    color: rgba(23, 23, 23, 0.7);
+    font-size: 14px;
+}
+
+.price{
+    color: rgb(56, 55, 52);
+    font-size: 14px;
+    font-family: ProximaNova-Semibold;
+    line-height: 18px;
+}
+
+.btn1{
+    background: #218cac;
+    border: 1px solid #218cac;
+    color: #fff;
+    padding: 6px 8px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.btn1:hover{
+    opacity: .8;
+    transition: opacity 50ms ease-in;
+}
+
+.book{
+    display: flex;
+    align-items: center;
+}
+
+
+@media (max-width:900px) {
+    .booking{
+        width: 550px;
+
+    }
+}
+
+@media (max-width:700px) {
+    .booking{
+        display: flex
+        ;
+            justify-content: space-between;
+            flex-direction: column;
+            width: 188px;
+    }
+
+}
+
+@media (max-width:500px) {
+    .container{
+        background-color: #fff;
+        width: 300px;
+        padding: 10px;
+        border-radius: 7px;
+    }
+
+    .listContainer{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .BarbershopGroup{
+        display: flex
+        ;
+            justify-content: center;
+            align-items: center;
+    }
+}
