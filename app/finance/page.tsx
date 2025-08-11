@@ -1,4 +1,5 @@
 'use client'
+import BurgerMenu from '../components/burgermenu/burgermenu';
 import Header2 from '../components/header2/header2'
 import styles from './page.module.scss'
 import Image from 'next/image';

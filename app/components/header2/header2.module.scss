@@ -1,4 +1,4 @@
-.header{
+.header {
     width: 100%;
     height: 78px;
     background-color: #fff;
@@ -7,28 +7,33 @@
     z-index: 999;
 }
 
-.headerContainer{
+.headerContainer {
     max-width: 1352px;
-    margin: auto;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
+    gap: 5px;
     align-items: center;
     padding: 17px;
 }
 
-.headerText{
+.headerText {
     display: flex;
     align-items: center;
-    gap: 60px;
+    justify-content: space-between;
+    gap: 40px;
 }
 
-.Text{
+.Text {
     color: #181818;
-    font-size: 14px;
+    font-size: 13px;
     cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
-.Btn1{
+
+.Btn1 {
     border: 1px solid #e6ebf4;
     border-radius: 35px;
     background: transparent;
@@ -38,3 +43,55 @@
     cursor: pointer;
     color: #2354a5;
 }
+
+.bigmenu {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px
+}
+
+@media (min-width: 810px) {
+
+    .burgermenudiv *, .burgermenudiv {
+        width: 0px;
+        height: 0px;
+        font-size: 0;
+    }
+
+
+    
+}
+
+@media (max-width: 810px) {
+    .headerText, .headerText p {
+        font-size: 0px;
+        width: 0px;
+        height: 0px;
+    }
+
+    .burgermenudiv {
+        width: auto;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 17px;
+    }
+
+    .headerContainer {
+        justify-content: space-around;
+    }
+}
+
+@media (min-width: 811px) and (max-width: 860px) {
+    .Text{
+        font-size: 11px;
+    }
+
+    .burgermenudiv *, .burgermenudiv {
+        width: 0px;
+        height: 0px;
+    }
+
+}
+

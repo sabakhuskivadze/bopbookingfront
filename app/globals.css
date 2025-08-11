@@ -7,3 +7,10 @@
 body{
   background-color: #F9F9F9;
 }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
