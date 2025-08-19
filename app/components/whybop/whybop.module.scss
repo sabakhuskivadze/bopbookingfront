@@ -85,3 +85,16 @@
     flex-direction: column;
     gap: 20px;
 }
+
+@media (max-width:1108px) {
+    .card{
+            height: 329px;
+    width: 587px;
+    max-width: 100%;
+    }
+
+    .container{
+            justify-content: center;
+    flex-wrap: wrap;
+    }
+}

@@ -18,7 +18,7 @@ export default function Card(props:Props) {
         <div className={styles.card}>
             <div className={styles.container}>
                 <div className={styles.cardContainer}>
-                <Image src={props.imgUrl} alt="web icon" width={456} height={487} />
+                <Image className={styles.images} src={props.imgUrl} alt="web icon" width={456} height={487} />
                 <div className={styles.cardTextGroup}>
                     <div className={styles.text}>
                         <h2 className={styles.title}>{props.title}</h2>

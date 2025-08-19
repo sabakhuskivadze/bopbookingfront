@@ -1,17 +1,85 @@
-.workBop{
-    width: 100%;
-    max-width: 1400px;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
-    padding-top: 40px;
+.workBop {
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-top: 40px;
 }
 
-.cards{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
 }
 
+/* Desktop view */
+.desktop {
+  display: flex;
+}
+
+.mobile {
+  display: none;
+}
+
+.carouselWrapper {
+  position: relative;
+}
+
+/* --- Center slides in carousel --- */
+.carouselWrapper :global(.slick-slide) {
+  display: flex !important;
+  justify-content: center;
+  padding: 0 8px; /* დაშორება სლაიდებს შორის */
+}
+
+.carouselWrapper :global(.slick-slide > div) {
+  max-width: 320px; /* card ზომა */
+  width: 100%;
+}
+
+/* Prev/Next Buttons */
+.prevBtn,
+.nextBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prevBtn {
+  left: 10px;
+}
+
+.nextBtn {
+  right: 10px;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .desktop {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+}
+
+/* Extra spacing for very small screens */
+@media (max-width: 480px) {
+  .carouselWrapper :global(.slick-slide) {
+    padding: 0 12px; /* მეტი დაშორება პატარა ეკრანზე */
+  }
+}

@@ -39,7 +39,7 @@ export default function AboutWeb() {
                     <button onClick={register} className={styles.btn2}>შესვლა | რეგისტრაცია </button>
                 </div>
             </div>
-            <Image src="/icon1.svg" alt="web icon" width={569} height={272} />
+            <Image className={styles.imagesaboutbop} src="/icon1.svg" alt="web icon" width={569} height={272} />
         </div>
         </div>
         </>

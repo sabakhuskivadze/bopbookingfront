@@ -63,3 +63,17 @@
     font-family: Gilroy-Medium;
     font-size: 16px;
 }
+
+@media (max-width:500px) {
+    .images{
+        width: 100%;
+    }
+    .cardTextGroup{
+            background-color: #fff;
+    position: relative;
+    border-radius: 0 0 12px 12px;
+    height: 236px;
+    bottom: 76px;
+    width: 100%;
+    }
+}
