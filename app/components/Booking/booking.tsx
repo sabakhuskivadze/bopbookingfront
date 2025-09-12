@@ -32,8 +32,26 @@ export default function Booking(props: Props) {
     const [selectDate1, setSelectDate1] = useState<Dayjs | null>(null)
     const [hairstyles, setHairstyles] = useState<{ name: string; price: string; id:number }[]>([]);
     const [hairstyleId, setHairstyleId] = useState<number>()
+    const [showBtnMeeting, setShowBtnMeeting] = useState(false)
     const router = useRouter();
 
+
+     useEffect(() => {
+            const value = localStorage.getItem('token');
+    
+            if (value) {
+                 axios.get("http://localhost:3001/user/me", {
+                    headers: {
+                        Authorization: `Bearer ${value}`
+                    }
+                }).then((data) => {
+                    if (data.data.role == "admin") {
+                        setShowBtnMeeting(true)
+                    }
+                })
+        
+            }
+        }, [])
 
     const showModal1 = () => {
         setOpen(true);
@@ -451,7 +469,9 @@ export default function Booking(props: Props) {
                             <h1 className={styles.serviceName}>Hair by Caprice</h1>
                             {isPrivilegedUser && (
                                 <div className={styles.adminPanel}>
-                                    <Image
+                                  {showBtnMeeting && (
+                                    <>
+                                      <Image
                                         className={styles.salonImg1}
                                         src={"/Vector.svg"}
                                         alt="hair styling"
@@ -462,6 +482,8 @@ export default function Booking(props: Props) {
                                     <Button className={styles.AddBtn} onClick={showModal1}>
                                         Add meeting
                                     </Button>
+                                    </>
+                                  )}
                                     <Modal
                                         title="Title"
                                         open={open}

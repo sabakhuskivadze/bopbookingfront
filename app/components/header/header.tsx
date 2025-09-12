@@ -58,7 +58,8 @@ export default function Header() {
         setShow(checked);
       };
 
-    axios.get("http://localhost:3001/user/me")
+
+  
     
     useEffect(() => {
       const slots = JSON.parse(localStorage.getItem("bookedSlots") || "[]");

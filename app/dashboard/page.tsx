@@ -23,6 +23,7 @@ export default function Dashboard() {
     const [enterDescription, setEnterDesc] = useState('')
     const [enterImgUrl, setEnterImgUrl] = useState('')
     const [enterLocation, setEnterLocation] = useState('')
+    const [showBarberAdd, setShowbarberAdd] = useState(false)
     const showModal = () => {
         setOpen(true);
     };
@@ -101,6 +102,23 @@ export default function Dashboard() {
         }
     }, [])
 
+     useEffect(() => {
+        const value = localStorage.getItem('token');
+
+        if (value) {
+             axios.get("http://localhost:3001/user/me", {
+                headers: {
+                    Authorization: `Bearer ${value}`
+                }
+            }).then((data) => {
+                if (data.data.role == "admin") {
+                    setShowbarberAdd(true)
+                }
+            })
+    
+        }
+    }, [])
+
     useEffect(() => {
         const status = localStorage.getItem('status')
         if (status == "admin") {
@@ -127,9 +145,11 @@ export default function Dashboard() {
                                 {isAdmin && (
 
                                     <>
-                                        <Button className={styles.addBtn} onClick={showModal}>
+                                    {showBarberAdd && (
+                                            <Button className={styles.addBtn} onClick={showModal}>
                                             Add barbershop
                                         </Button>
+                                    )}
                                         <Modal
                                             title="Title"
                                             open={open}
